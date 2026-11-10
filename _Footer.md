@@ -1,0 +1,1 @@
+These pages are generated from [`docs/manual`](https://github.com/lcajigasm/omega/tree/main/docs/manual) in the repository. To change them, open a pull request there. omega is [MIT licensed](https://github.com/lcajigasm/omega/blob/main/LICENSE).
