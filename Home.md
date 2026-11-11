@@ -27,7 +27,7 @@ anything. Windows, the desktop app and the other ways to install are in
 
 | Page | What is in it |
 |---|---|
-| [Install and set up](Install-and-set-up) | Homebrew, binaries for the three systems, the desktop app, building from source, `omega setup` |
+| [Install and set up](Install-and-set-up) | Homebrew, binaries for the three systems, the container image, the desktop app, building from source, `omega setup` |
 | [Tasks and the guided run](Tasks-and-the-guided-run) | What each task does, `omega full` stage by stage, unattended runs (cron, launchd, CI) |
 | [The interface](The-interface) | The full-screen interface, the session panel, shortcuts, slash commands, selection cards |
 | [Models and cost](Models-and-cost) | How the two models are chosen, prices, fixing a model, local models |

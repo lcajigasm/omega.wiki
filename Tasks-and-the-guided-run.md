@@ -6,6 +6,7 @@
 | Task | What it does | Changes the system | Model (automatic) |
 |---|---|---|---|
 | none (`omega` alone) | checks the state, updates everything, cleans up and summarises | yes | fast → smart on failure |
+| `quick` | one-click safe maintenance: trash, caches, updates check, health | yes | fast → smart on failure |
 | `update` | updates only (like topgrade) | yes | fast → smart on failure |
 | `clean` | measures what takes up space and cleans (like `mo clean`) | yes | fast → smart on failure |
 | `analyze` | report, then a card with the recommendations | only what you pick | fast → smart on failure |
@@ -64,8 +65,10 @@ Between two stages a card says how the last one ended and what comes next:
 | `p` | opens the plan again, to tick or untick what has not run |
 | `q` | ends the run here |
 
-Inside a stage, `Esc` on an empty input ends it and moves on, and `ctrl+c`
-stops that stage only. A stage that fails does not stop the run. The run ends
+A stage ends when its work does, and the card for the next one appears: you
+never type `/exit` to move on. What a stage needs from you it asks on cards
+while it runs, never as a question in its last message. `ctrl+c` stops that
+stage only. A stage that fails does not stop the run. The run ends
 with a summary of what was done, skipped, stopped and failed, with the time
 and the cost of each stage and the command that runs a pending one on its own;
 the same summary stays in the terminal after omega leaves.
