@@ -190,6 +190,7 @@ omega [task] [flags]
 | `--sudo` | ask for sudo at the start and keep it alive |
 | `--no-tui` | plain text output |
 | `--once` | exit when the agent finishes instead of asking for more |
+| `-U, --unattended` | `omega full` only: every stage with no questions, the sudo password asked once ([more](Tasks-and-the-guided-run#unattended-runs)) |
 | `-v, --version` | version |
 | `--no-ai`, `--offline` | run deterministically without calling an AI model |
 | `--json` | output report as structured JSON |
@@ -211,6 +212,7 @@ omega [task] [flags]
 | `omega docker` | measure Docker and clean what you select |
 | `omega menu` | home screen: every command on one screen, started with Enter |
 | `omega full [--only a,b] [--skip a,b]` | everything, stage by stage in one interface: choose the stages, see what each does and why, skip, repeat or stop |
+| `omega unattended [--only a,b] [--skip a,b]` | `omega full --unattended`: every stage with no questions, the sudo password asked once and every approval answered yes |
 | `omega mac [status\|login\|background\|menubar\|dock\|shortcuts]` | review what runs at login and in the background, the menu bar, the Dock and shortcut conflicts (AI-guided without a subcommand) |
 | `omega mac permissions` | remove privacy entries of binaries and apps that are gone |
 | `omega mac apps` | unused apps, Intel-only apps and leftovers of removed apps |
@@ -229,6 +231,9 @@ omega [task] [flags]
 | `omega quick` | one-click safe maintenance for everyday users |
 | `omega net flush\|ping\|ports\|kill\|audit` | network, DNS cache flush, registry ping, port conflict hunter and hosts audit |
 | `omega git status\|clean\|gc` | git repository hygiene across dev folders: merged branches, unpushed work, .git optimization |
+| `omega skills [list\|audit]` | the skills of your AI coding agents, who sees each one and what is wrong with them; `--json` for the inventory |
+| `omega skills install <folder\|git-url\|owner/repo>` | install the skills of a folder or a repository for every agent (`--skill`, `--to`, `--copy`, `--force`) |
+| `omega skills sync\|update\|remove` | share skills with every installed agent, update them from their source, remove them |
 | `omega disk duplicates\|large\|artifacts` | duplicate file finder by SHA-256, large files, and dev build artifact cleanup |
 | `omega audit ssh\|secrets` | SSH directory & key permissions audit, and shell history secret leak scanner |
 | `omega privacy [--clean]` | review OS telemetry and safely clean browser caches |
